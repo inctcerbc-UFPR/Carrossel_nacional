@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parceiros Internacionais</title>
+  <style>
+    .cerbc-wrapper *, .cerbc-wrapper *::before, .cerbc-wrapper *::after { 
+      box-sizing: border-box; margin: 0; padding: 0; 
+    }
+    
+    .cerbc-wrapper {
+      --card-bg: #ffffff;
+      --fade-color: #28285b;
+      --card-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      --border: rgba(255,255,255,0.1);
+      
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      width: 100%;
+      overflow: hidden; 
+      padding: 10px 0;
+    }
+
+    .carousel-outer { position: relative; overflow: hidden; width: 100%; }
+    .carousel-track { display: flex; width: max-content; }
+    .carousel-content { display: flex; gap: 16px; padding-right: 16px; }
+    
+    .scroll-left { animation: scrollLeft 60s linear infinite; }
+    .carousel-outer:hover .carousel-track { animation-play-state: paused; }
+    
+    .logo-card {
+      flex-shrink: 0; width: 140px; height: 95px; background: var(--card-bg);
+      border-radius: 8px; box-shadow: var(--card-shadow); border: 1px solid var(--border);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 6px; padding: 10px; transition: transform 0.2s ease;
+    }
+    .logo-card:hover { transform: translateY(-4px) scale(1.03); }
+    .logo-card img { height: 45px; max-width: 110px; object-fit: contain; }
+    
+    .carousel-outer::before, .carousel-outer::after {
+      content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 10; pointer-events: none;
+    }
+    .carousel-outer::before { left: 0; background: linear-gradient(to right, var(--fade-color) 0%, transparent 100%); }
+    .carousel-outer::after { right: 0; background: linear-gradient(to left, var(--fade-color) 0%, transparent 100%); }
+    
+    @keyframes scrollLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+  </style>
+</head>
+<body>
+
+  <div class="cerbc-wrapper">
+    <div class="carousel-outer">
+      <div class="carousel-track scroll-left">
+        <div class="carousel-content">
+          <div class="logo-card"><img src="40.png" alt="Radboud UMC/CWZ"/></div>
+          <div class="logo-card"><img src="22.png" alt="Westerdijk"/></div>
+          <div class="logo-card"><img src="26.png" alt="Shanghai Med"/></div>
+          <div class="logo-card"><img src="43.png" alt="Shanghai Key Lab"/></div>
+          <div class="logo-card"><img src="42.png" alt="Peking Univ"/></div>
+          <div class="logo-card"><img src="41.png" alt="NHRI"/></div>
+          <div class="logo-card"><img src="24.png" alt="U. Minnesota"/></div>
+          <div class="logo-card"><img src="23.png" alt="RIIMICO"/></div>
+          <div class="logo-card"><img src="44.png" alt="UA"/></div>
+          <div class="logo-card"><img src="46.png" alt="UL"/></div>
+          <div class="logo-card"><img src="21.png" alt="UNITUS"/></div>
+          <div class="logo-card"><img src="30.png" alt="U.FRONTERA"/></div>
+          <div class="logo-card"><img src="27.png" alt="UMINHO"/></div>
+        </div>
+        <div class="carousel-content">
+          <div class="logo-card"><img src="40.png" alt="Radboud UMC/CWZ"/></div>
+          <div class="logo-card"><img src="22.png" alt="Westerdijk"/></div>
+          <div class="logo-card"><img src="26.png" alt="Shanghai Med"/></div>
+          <div class="logo-card"><img src="43.png" alt="Shanghai Key Lab"/></div>
+          <div class="logo-card"><img src="42.png" alt="Peking Univ"/></div>
+          <div class="logo-card"><img src="41.png" alt="NHRI"/></div>
+          <div class="logo-card"><img src="24.png" alt="U. Minnesota"/></div>
+          <div class="logo-card"><img src="23.png" alt="RIIMICO"/></div>
+          <div class="logo-card"><img src="44.png" alt="UA"/></div>
+          <div class="logo-card"><img src="46.png" alt="UL"/></div>
+          <div class="logo-card"><img src="21.png" alt="UNITUS"/></div>
+          <div class="logo-card"><img src="30.png" alt="U.FRONTERA"/></div>
+          <div class="logo-card"><img src="27.png" alt="UMINHO"/></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

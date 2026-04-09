@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parceiros Nacionais</title>
+  <style>
+    .cerbc-wrapper *, .cerbc-wrapper *::before, .cerbc-wrapper *::after { 
+      box-sizing: border-box; margin: 0; padding: 0; 
+    }
+    
+    .cerbc-wrapper {
+      --card-bg: #ffffff;
+      --fade-color: #28285b; /* Cor do fundo azul do seu site */
+      --card-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      --border: rgba(255,255,255,0.1);
+      
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      width: 100%;
+      overflow: hidden; 
+      padding: 10px 0;
+    }
+
+    .carousel-outer { position: relative; overflow: hidden; width: 100%; margin-bottom: 20px; }
+    .carousel-outer:last-child { margin-bottom: 0; }
+    
+    .carousel-track { display: flex; width: max-content; }
+    .carousel-content { display: flex; gap: 16px; padding-right: 16px; }
+    
+    .scroll-left { animation: scrollLeft 50s linear infinite; }
+    .scroll-right { animation: scrollRight 50s linear infinite; }
+    .carousel-outer:hover .carousel-track { animation-play-state: paused; }
+    
+    .logo-card {
+      flex-shrink: 0; width: 140px; height: 95px; background: var(--card-bg);
+      border-radius: 8px; box-shadow: var(--card-shadow);
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      gap: 6px; padding: 10px; transition: transform 0.2s ease;
+      border: 1px solid var(--border);
+    }
+    .logo-card:hover { transform: translateY(-4px) scale(1.03); }
+    .logo-card img { height: 45px; max-width: 110px; object-fit: contain; }
+    
+    .carousel-outer::before, .carousel-outer::after {
+      content: ''; position: absolute; top: 0; bottom: 0; width: 80px; z-index: 10; pointer-events: none;
+    }
+    .carousel-outer::before { left: 0; background: linear-gradient(to right, var(--fade-color) 0%, transparent 100%); }
+    .carousel-outer::after { right: 0; background: linear-gradient(to left, var(--fade-color) 0%, transparent 100%); }
+    
+    @keyframes scrollLeft { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+    @keyframes scrollRight { 0% { transform: translateX(-50%); } 100% { transform: translateX(0); } }
+  </style>
+</head>
+<body>
+
+  <div class="cerbc-wrapper">
+    <div class="carousel-outer">
+      <div class="carousel-track scroll-left">
+        <div class="carousel-content">
+          <div class="logo-card"><img src="10.png" alt="UFPE"/></div>
+          <div class="logo-card"><img src="13.png" alt="UFPI"/></div>
+          <div class="logo-card"><img src="8.png" alt="UFGD"/></div>
+          <div class="logo-card"><img src="9.png" alt="UFMS"/></div>
+          <div class="logo-card"><img src="33.png" alt="UFMT"/></div>
+          <div class="logo-card"><img src="14.png" alt="UFMA"/></div>
+          <div class="logo-card"><img src="1.png" alt="UNILA"/></div>
+          <div class="logo-card"><img src="11.png" alt="UFSC"/></div>
+          <div class="logo-card"><img src="34.png" alt="UTFPR"/></div>
+          <div class="logo-card"><img src="35.png" alt="UFDPar"/></div>
+          <div class="logo-card"><img src="36.png" alt="UNIFESP"/></div>
+          <div class="logo-card"><img src="31.png" alt="UFAC"/></div>
+          <div class="logo-card"><img src="32.png" alt="UFPR"/></div>
+        </div>
+        <div class="carousel-content">
+          <div class="logo-card"><img src="10.png" alt="UFPE"/></div>
+          <div class="logo-card"><img src="13.png" alt="UFPI"/></div>
+          <div class="logo-card"><img src="8.png" alt="UFGD"/></div>
+          <div class="logo-card"><img src="9.png" alt="UFMS"/></div>
+          <div class="logo-card"><img src="33.png" alt="UFMT"/></div>
+          <div class="logo-card"><img src="14.png" alt="UFMA"/></div>
+          <div class="logo-card"><img src="1.png" alt="UNILA"/></div>
+          <div class="logo-card"><img src="11.png" alt="UFSC"/></div>
+          <div class="logo-card"><img src="34.png" alt="UTFPR"/></div>
+          <div class="logo-card"><img src="35.png" alt="UFDPar"/></div>
+          <div class="logo-card"><img src="36.png" alt="UNIFESP"/></div>
+          <div class="logo-card"><img src="31.png" alt="UFAC"/></div>
+          <div class="logo-card"><img src="32.png" alt="UFPR"/></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-outer">
+      <div class="carousel-track scroll-right">
+        <div class="carousel-content">
+          <div class="logo-card"><img src="16.png" alt="UEL"/></div>
+          <div class="logo-card"><img src="15.png" alt="UEM"/></div>
+          <div class="logo-card"><img src="47.png" alt="UNESP"/></div>
+          <div class="logo-card"><img src="37.png" alt="ILMD FIOCRUZ"/></div>
+          <div class="logo-card"><img src="17.png" alt="CNPF"/></div>
+          <div class="logo-card"><img src="19.png" alt="Hospital Pequeno Príncipe"/></div>
+          <div class="logo-card"><img src="6.png" alt="Instituto Pelé Pequeno Príncipe"/></div>
+          <div class="logo-card"><img src="20.png" alt="FMT-HVD"/></div>
+          <div class="logo-card"><img src="38.png" alt="Governo do Amazonas"/></div>
+          <div class="logo-card"><img src="5.png" alt="ICMBio"/></div>
+        </div>
+        <div class="carousel-content">
+          <div class="logo-card"><img src="16.png" alt="UEL"/></div>
+          <div class="logo-card"><img src="15.png" alt="UEM"/></div>
+          <div class="logo-card"><img src="47.png" alt="UNESP"/></div>
+          <div class="logo-card"><img src="37.png" alt="ILMD FIOCRUZ"/></div>
+          <div class="logo-card"><img src="17.png" alt="CNPF"/></div>
+          <div class="logo-card"><img src="19.png" alt="Hospital Pequeno Príncipe"/></div>
+          <div class="logo-card"><img src="6.png" alt="Instituto Pelé Pequeno Príncipe"/></div>
+          <div class="logo-card"><img src="20.png" alt="FMT-HVD"/></div>
+          <div class="logo-card"><img src="38.png" alt="Governo do Amazonas"/></div>
+          <div class="logo-card"><img src="5.png" alt="ICMBio"/></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
